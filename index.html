@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./main.css">
+    </head>
+<body>
+    <header>
+        <img src="./images/headerimg-camera.png" alt="Ilustração de uma máquina fotográfica.">
+            <source>
+        </img>
+        <h1>Galeria de Fotos</h1>
+        <button type="button" title="Clique aqui para adicionar uma nova imagem.">Nova imagem +</button>
+    </header>
+    <form>
+        <h2>Insira uma nova imagem</h2>
+        <input type="url" id="endereco-img" required placeholder="URL da imagem">
+        <button type="submit">Adicionar</button>
+        <button type="reset" id="botaoCan" title="Clique aqui para cancelar upload da imagem.">Cancelar</button>
+    </form>
+    <ul>
+        <li>
+            <img src="./images/img (1).jpg" alt="Fotografia do Taj Mahal."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto2.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div class="overlay-img-link">
+        </li>
+        <li>
+            <img src="./images/img (2).jpg" alt="Fotografia de indianos festejando o Holi (Conhecido como 'Festival das Cores' ou 'Festival do Amor'.)."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto3.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (3).jpg" alt="Fotografia de um bezerro sentado na rua, em algum lugar da Índia."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (4).jpg" alt="Fotografia de pássaros brancos migrando."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (5).jpg" alt="Fotografia de uma parede de tijolos com uma janela ao centro."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (6).jpg" alt="Fotografia do interior de uma casa, com foco em uma escada a qual está escrito algumas palavras a cada lance: 'A cada passo subo um lance, a cada lance lanço o corpo pelo ar'."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (7).jpg" alt="Fotografia de uma casa de campo."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (8).jpg" alt="Fotografia de um belo e extenso campo de flores"/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (9).jpg" alt="Fotogafria de algumas flores ao campo."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (10).jpg" alt="Fotografia aerea do mar quabrando em algumas rochas."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (11).jpg" alt="Fotografia da praia, onde uma onda quebra a beira do mar."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (13).jpg" alt="Fotografia da encosta de uma praia."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (14).jpg" alt="Fotografia de algumas pessoas admirando o céu estrelado."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (15).jpg" alt="Fotografia de uma paisagem com montanhas de grama verde e céu azul exuberante."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (16).jpg" alt="Fotografia de uma casa no lago ao pé de montanhas cobertas de neve."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (17).jpg" alt="Fotografia de habitações na Índia."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (18).jpg" alt="Fotografia aerea da orla de uma praia."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+        <li>
+            <img src="./images/img (19).jpg" alt="Fotografia de um carro no meio da praia, em um extenso lençol de areia."/>
+            <div class="overlay-img-link">
+                <a href="./images/foto4.jpg" title="veja a imagem em tamanho real" target="_blank">
+                    Clique aqui e veja a imagem em tamanho real.
+                </a>
+            </div>
+        </li>
+    </ul>
+    <script src="./lib.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>

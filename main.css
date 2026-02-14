@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playwrite NZ Basic", cursive;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+}
+
+body {
+    background-image: url('./images/bg.jpg');
+    background-repeat: repeat;
+}
+
+
+header {
+    background-color: #FF5B5B;
+    padding: 16px 0;
+    color: #F0FFC3;
+    display: flex;
+    border-bottom: 16px solid #9CCFFF;
+    justify-content: center;
+}
+
+header img {
+    height: 50px;
+    width: 50px;
+}
+
+header button {
+    margin-left: 16px;
+    border: none;
+}
+
+form {
+    background-color: #f0ffc3b2;
+    color: #FF5B5B;
+    padding: 24px 0;
+    text-align: center;
+    display: none;
+}
+
+form h2{
+    margin-bottom: 16px;
+}
+
+input, button {
+    padding: 16px;
+    color: #FF5B5B;
+    border: none;
+    cursor: pointer;
+}
+
+#botaoCan {
+    background-color: #FF5B5B;
+    color: #F0FFC3;
+}
+
+ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+ul li {
+    max-width: 25%;
+    list-style: none;
+    position: relative;
+    max-height: 300px;
+    overflow-y: hidden;
+}
+
+ul li img {
+    width: 100%;
+    height: 100%;
+}
+
+.overlay-img-link a {
+    font-size: 10px;
+    text-decoration: none;
+    color:#b1b1b1;
+    margin-left: 16px;
+}
+
+.overlay-img-link {
+    padding: 5px;
+    background-color: #000000af;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transition: all ease .5s;
+}
+
+ul li:hover .overlay-img-link {
+    opacity: 1;
+}
